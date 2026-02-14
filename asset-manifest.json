@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/beezy-data-map/static/css/main.e6c13ad2.css",
+    "main.js": "/beezy-data-map/static/js/main.9842f2d5.js",
+    "static/js/453.4e40856f.chunk.js": "/beezy-data-map/static/js/453.4e40856f.chunk.js",
+    "index.html": "/beezy-data-map/index.html",
+    "main.e6c13ad2.css.map": "/beezy-data-map/static/css/main.e6c13ad2.css.map",
+    "main.9842f2d5.js.map": "/beezy-data-map/static/js/main.9842f2d5.js.map",
+    "453.4e40856f.chunk.js.map": "/beezy-data-map/static/js/453.4e40856f.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.9842f2d5.js"
+  ]
+}
